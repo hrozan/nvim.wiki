@@ -13,7 +13,7 @@ npm install -g typescript typescript-language-server
 npm install -g yaml-language-server
 ```
 
-### JSON, CSS, HTML, Eslint
+### JSON
 ```
 npm i -g vscode-langservers-extracted
 ```
@@ -26,16 +26,6 @@ npm install -g dockerfile-language-server-nodejs
 ### Bash
 ```
 npm i -g bash-language-server
-```
-
-### Emmet
-```
-npm install -g emmet-ls 
-```
-
-### Vue
-```
-npm install -g @volar/server
 ```
 
 ### Rust

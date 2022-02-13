@@ -3,12 +3,29 @@
 - `<C-q>` quit current tab
 - `<A-q>` save all and quit
 - `<C-s>` save all
-- `U` redi
+- `U` redu
 - `<C-a>` copy all content
+
+### LSP
+
+- `rn` rename
+- `<C-Space>` code action
+
+#### Go to
+- `gd` go to definition
+- `gi` go to implementation
+- `gD` go to declaration 
+- `gr` go to references
+- `]d` go to next diagnostic
+- `[d` go to prev diagnostic
+
+#### Docs
+- `K` hover
+- `kt`type definition
 
 ### Packer
 
-- `<C-p>` packer sync and reload 
+- `<C-P>` packer sync and reload 
 
 ### NvimTree
 
@@ -43,7 +60,7 @@
 
 - `gr` reset currnt hunk
 
-### Formatter
+### Formater
 
 - `<A-f>` format file
 
@@ -54,6 +71,10 @@
 ### Trouble
 
 - `<A-3>` open trouble 
+
+### Terminal
+
+- `<A-6>` open terminal 
 
 ### Hop
 

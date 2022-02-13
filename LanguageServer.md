@@ -13,7 +13,7 @@ npm install -g typescript typescript-language-server
 npm install -g yaml-language-server
 ```
 
-### JSON
+### JSON, CSS, HTML, Eslint
 ```
 npm i -g vscode-langservers-extracted
 ```

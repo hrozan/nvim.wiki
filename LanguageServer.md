@@ -1,5 +1,3 @@
-# Languages Server (LSP)
-
 ### Lua
 ```
 pamac install lua-language-server

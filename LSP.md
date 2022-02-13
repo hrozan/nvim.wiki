@@ -1,7 +1,3 @@
-# Neovim 
-
-## Mappings
-
 ### Nvim
 
 - `<C-q>` quit current tab

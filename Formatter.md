@@ -3,7 +3,7 @@
 npm install -g prettier
 ```
 
-### Rust Analizer
+### Rust Analyzer
 ```
 pamac install rust-analyzer
 ```

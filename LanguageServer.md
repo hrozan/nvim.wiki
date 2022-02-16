@@ -1,6 +1,6 @@
 ### Lua
 ```
-pamac install lua-language-server
+yay -S lua-language-server
 ```
 
 ### Typescript
@@ -30,12 +30,12 @@ npm i -g bash-language-server
 
 ### Rust
 ```
-pamac install rust-analyzer 
+yay -S rust-analyzer 
 ```
 
 ### C/C++
 Install `clangd`
 ```
-pamac install clang
+yay -S clang
 ```
 

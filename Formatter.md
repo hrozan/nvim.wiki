@@ -5,7 +5,7 @@ npm install -g prettier
 
 ### Rust Analyzer
 ```
-pamac install rust-analyzer
+yay -S rust-analyzer
 ```
 
 ### LuaFormatter 

@@ -41,5 +41,5 @@ yay -S clang
 
 All
 ```bash
-npm i -G typescript typescript-language-server yaml-language-server vscode-langservers-extracted dockerfile-language-server-nodejs bash-language-server
+npm install -g typescript typescript-language-server yaml-language-server vscode-langservers-extracted dockerfile-language-server-nodejs bash-language-server
 ```
